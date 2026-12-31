@@ -7,9 +7,7 @@ authors: Megan A. Jones
 contributors:
 estimatedTime: 1 hour
 packagesLibraries:
-topics: data management, rep-sci
-language: 
-tutorialSeries: 
+topics: data-management, rep-sci
 languagesTool: git
 dataProduct:
 code1:
@@ -36,7 +34,7 @@ group via the Data Institute’s GitHub repo.
 
 You should have completed the following after Pre-institute week 2:
 
-* Fork & clone the **NEON-DataSkills/DI-NEON-participants** repo.
+* Fork & clone the **NEONScience/DI-NEON-participants** repo.
 * Create a .md file in the `participants/2018-RemoteSensing/pre-institute2-git` directory of the
 repo. Name the document LastName-FirstName.md.
 * Write a biography that introduces yourself to the other participants. Please
@@ -47,9 +45,9 @@ provide basic information including:
   + an updated version of your Capstone Project idea,
   + and the list of data (NEON or other) to support the project that you created
 during last week’s materials.
-* Push the document from your local computer to your GithHub repo.
-* Created a Pull Request to merge this document back into the
-**NEON-DataSkills/DI-NEON-participants** repo.
+* Push the document from your local computer to your GitHub repo.
+* Create a Pull Request to merge this document back into the
+**NEONScience/DI-NEON-participants** repo.
 
 NOTE: The Data Institute repository is a public repository, so all members of
 the Institute, as well as anyone in the general public who stumbles on the repo,

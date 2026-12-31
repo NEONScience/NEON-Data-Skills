@@ -11,7 +11,7 @@ topics: data-management, rep-sci
 languagesTool: git
 dataProduct:
 code1:
-tutorialSeries: [git-github]
+tutorialSeries: git-github
 urlTitle: github-forks-repos
 ---
 
@@ -20,13 +20,14 @@ In this tutorial, we will fork, or create a copy in your github.com account,
 an existing GitHub repository. We will also explore the github.com interface.
 
 <div id="ds-objectives" markdown="1">
+
 ## Learning Objectives
 At the end of this activity, you will be able to:
 
 * Create a GitHub account.
 * Know how to navigate to and between GitHub repositories.
-* Create your own fork, or copy, a GitHub repository.
-* Explain the relationship between your forked repository and the master
+* Create your own fork, or copy, of a GitHub repository.
+* Explain the relationship between your forked repository and the central
 repository it was created from.
 
 ****
@@ -37,34 +38,36 @@ repository it was created from.
 * <a href="http://rogerdudler.github.io/git-guide/files/git_cheat_sheet.pdf" target="_blank"> Diagram of Git Commands </a>
 -- this diagram includes more commands than we will
 learn in this series but includes all that we use for our standard workflow.
-* <a href="https://help.github.com/articles/good-resources-for-learning-git-and-github/" target="_blank"> GitHub Help Learning Git resources </a>
+* <a href="https://docs.github.com/en/get-started/start-your-journey/git-and-github-learning-resources" target="_blank"> GitHub Docs: Git and GitHub learning resources </a>
 
 </div>
 
 ## Create An Account
-If you do not already have a GitHub account, go to <a href="http://github.com" target="_blank" >GitHub </a> and sign up for
+If you do not already have a GitHub account, go to <a href="https://github.com" target="_blank" >GitHub </a> and sign up for
 your free account. Pick a username that you like! This username is what your
 colleagues will see as you work with them in GitHub and Git.
 
-Take a minute to setup your account. If you want to make your account more
+Take a minute to set up your account. If you want to make your account more
 recognizable, be sure to add a profile picture to your account!
 
 If you already have a GitHub account, simply sign in.
 
 <div id="ds-dataTip" markdown="1">
+
 <i class="fa fa-star"></i> **Data Tip:** Are you a student? Sign up for the
 <a href="https://education.github.com/pack" target="_blank" >Student Developer Pack</a>
-and get the Git Personal account free (with unlimited private repos and other
-discounts/options; normally $7/month).
+and get GitHub Pro for free, along with other discounts and tools for
+students.
+
 </div>
 
 ## Navigate GitHub
 
 ### Repositories, AKA Repos
 
-Let's first discuss the repository or "repo". (The cool kids say repo, so we will
-jump on the git cool kid bandwagon) and use "repo" from here on in. According to
-<a href="https://help.github.com/articles/github-glossary/" target="_blank"> the GitHub glossary</a>:
+Let's first discuss the repository or "repo". The cool kids say repo, so we will
+jump on the git cool kid bandwagon and use "repo" from here on in. According to
+<a href="https://docs.github.com/en/get-started/learning-about-github/github-glossary" target="_blank"> the GitHub glossary</a>:
 
 > A repository is the most basic element of GitHub. They're easiest to imagine
 as a project's folder. A repository contains all of the project files (including
@@ -112,8 +115,8 @@ acceptance. We will explore pull requests more in the <a href="https://www.neons
 Git 06 tutorial.</a>
 
  <figure>
-	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/Git-MasterScreenshot-tabs.png">
-	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/Git-MasterScreenshot-tabs.png"
+	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/Git-MasterScreenshot-tabs.png">
+	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/Git-MasterScreenshot-tabs.png"
 	alt="Screenshot of the NEON Data Institute central repository on github.com highlighting the search bar, and six tabs below the repository name including: Code, Issues, Pull Request, Pulse, Graphics, and Settings.">
 	</a>
 	<figcaption> Screenshot of the NEON Data Institute central repository (note, 
@@ -144,18 +147,18 @@ copy of the repo that you create in **your account**. You can fork any repo at
 any time by clicking the fork button in the upper right hand corner on github.com.
 
  <figure>
-	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/GitHubGuides_Bootcamp-Fork.png">
-	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/GitHubGuides_Bootcamp-Fork.png" width="70%"
+	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/GitHubGuides_Bootcamp-Fork.png">
+	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/GitHubGuides_Bootcamp-Fork.png" width="70%"
 	alt="Graphic showing the fork button as it appears on the upper right hand corner of the github website.">
 	</a>
 	<figcaption> Click on the "Fork" button to fork any repo. Source:
-<a href="https://guides.github.com/activities/forking/" target="_blank">GitHub Guides</a>.  
+<a href="https://docs.github.com/en/get-started/exploring-projects-on-github/contributing-to-a-project" target="_blank">GitHub Docs</a> (originally from the retired GitHub Guides).  
 	</figcaption>
 </figure>
 
 <figure>
- <a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/git_fork_emphasis.png">
- <img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/git_fork_emphasis.png" width="70%"
+ <a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/git_fork_emphasis.png">
+ <img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/git_fork_emphasis.png" width="70%"
  alt="Graphic showing a fork of the central repository, which creates an exact copy of the repository in our own github account.">
  </a>
  <figcaption>When we fork a repo in github.com, we are telling Git to create an
@@ -169,16 +172,20 @@ any time by clicking the fork button in the upper right hand corner on github.co
 
 
  <div id="ds-challenge" markdown="1">
+
 ## Activity: Fork the NEON Data Institute Participants Repo
 
 Create your own fork of the DI-NEON-participants now.
+
 </div>
 
 
 <div id="ds-dataTip" markdown="1">
+
 <i class="fa fa-star"></i> **Data Tip:** You can change the name of a forked
 repo and it will still be connected to the central repo from which it was forked.
 For now, leave it the same.
+
 </div>
 
 ## Check Out Your Data Institute Fork
@@ -218,8 +225,8 @@ NEON central repo until you sync your fork with the NEON central repo.
 
 On the github.com website:
 
-* Navigate to desired repo that you want to fork.
-* Click Fork button.
+* Navigate to the repo that you want to fork.
+* Click the Fork button.
 
 ****
 

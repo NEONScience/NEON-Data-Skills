@@ -1,5 +1,5 @@
 ---
-syncID: 79a2980fe531424fb457b9c3ca61db6c 
+syncID: 79a2980fe531424fb457b9c3ca61db6c
 title: "Git 03: Git Clone - Work Locally On Your Computer"
 description: "This tutorial teaches you how to clone or copy a
 GitHub repository to your local computer."
@@ -12,7 +12,7 @@ topics: data-management, rep-sci
 languagesTool: git
 dataProduct:
 code1:
-tutorialSeries: [git-github]
+tutorialSeries: git-github
 urlTitle: github-git-clone
 ---
 
@@ -20,10 +20,11 @@ This tutorial covers how to `clone` a github.com repo to your computer so
 that you can work locally on files within the repo.
 
 <div id="ds-objectives" markdown="1">
+
 ## Learning Objectives
 At the end of this activity, you will be able to:
 
-* Be able to use the `git clone` command to create a local version of a GitHub
+* Use the `git clone` command to create a local version of a GitHub
 repository on your computer.
 
 ## Additional Resources
@@ -31,7 +32,7 @@ repository on your computer.
 * <a href="http://rogerdudler.github.io/git-guide/files/git_cheat_sheet.pdf" target="_blank"> Diagram of Git Commands </a>
 -- this diagram includes more commands than we will cover in this series but
 includes all that we use for our standard workflow.
-* <a href="https://help.github.com/articles/good-resources-for-learning-git-and-github/" target="_blank"> GitHub Help Learning Git resources.</a>
+* <a href="https://docs.github.com/en/get-started/start-your-journey/git-and-github-learning-resources" target="_blank"> GitHub Docs: Git and GitHub learning resources.</a>
 
 </div>
 
@@ -41,8 +42,8 @@ By forking the NEON repo, we created a copy of it in our github.com account.
 
 
 <figure>
- <a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/git_fork_emphasis.png">
- <img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/git_fork_emphasis.png" width="70%"
+ <a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/git_fork_emphasis.png">
+ <img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/git_fork_emphasis.png" width="70%"
  alt="Graphic showing a fork of the central repository, which creates an exact copy of the repository in our own github account.">
  </a>
  <figcaption>When you fork a repository on the github.com website, you are creating a
@@ -57,8 +58,8 @@ Now we will learn how to create a local version of our forked repo on our
 laptop, so that we can efficiently add to and edit repo content.
 
 <figure>
- <a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/git_clone.png">
- <img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/git_clone.png" width="70%"
+ <a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/git_clone.png">
+ <img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/git_clone.png" width="70%"
  alt="Graphic showing the workflow of creating a clone from the forked copy of the central repository, which creates an exact copy of the forked repository to your own computer. This process allows you to make edits to the documents on your own computer, and also serves as another backup of the materials.">
  </a>
  <figcaption>When you clone a repository to your local computer, you are creating a
@@ -76,11 +77,13 @@ Start from the github.com interface:
 
 1. Navigate to the repo that you want to clone (copy) to your computer --
 this should be `YOUR-USER-NAME/DI-NEON-participants`.  
-2. Click on the **Clone or Download** dropdown button and copy the URL of the repo.
+2. Click on the green **Code** dropdown button and copy the URL of the repo.
+(In older versions of GitHub, like the screenshot below, this button was
+labeled **Clone or Download**.)
 
  <figure>
-	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/Git-ForkScreenshot-clone.png">
-	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/Git-ForkScreenshot-clone.png"
+	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/Git-ForkScreenshot-clone.png">
+	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/Git-ForkScreenshot-clone.png"
 	alt="Screenshot of the NEON Data Institute forked repository on your personal github.com account. The image highlights the clone or download button, which allows you to copy the URL that you will need to clone the repository or download the files in the repository as a .zip file.">
 	</a>
 	<figcaption>The clone or download drop down allows you to copy the URL that
@@ -93,7 +96,7 @@ this should be `YOUR-USER-NAME/DI-NEON-participants`.
 
 Then on your local computer:
 
-1. Your computer should already be setup with Git and a bash shell interface.
+1. Your computer should already be set up with Git and a bash shell interface.
 If not, please refer to the Institute setup materials before continuing.
 2. Open bash on your computer and navigate to the local GitHub directory that
 you created using the Set-up Materials.
@@ -102,8 +105,8 @@ To do this, at the command prompt, type:
 
     $ cd ~/Documents/GitHub
 
-Note: If you have stored your GitHub directory in a location that is different
-- i.e. it is not `/Documents/GitHub`, be sure to adjust the above code to
+Note: If you have stored your GitHub directory in a different location
+(i.e., it is not `~/Documents/GitHub`), be sure to adjust the above code to
 represent the actual path to the GitHub directory on your computer.
 
 Now use `git clone` to clone, or create a copy of, the entire repo in the
@@ -111,22 +114,24 @@ GitHub directory on your computer.
 
 
     # clone the forked repo to our computer
-    $ git clone https://github.com/neon/DI-NEON-participants.git
+    $ git clone https://github.com/YOUR-USER-NAME/DI-NEON-participants.git
 
 <div id="ds-dataTip" markdown="1">
+
 <i class="fa fa-star"></i> **Data Tip:**
 Are you a Windows user and are having a hard time copying the URL into shell?
 You can copy and paste in the shell environment **after** you
 have the feature turned on. Right click on your bash shell window (at the top)
 and select "properties". Make sure "quick edit" is checked. You should now be
 able to copy and paste within the bash environment.
+
 </div>
 
 
 The output shows you what is being cloned to your computer.
 
 
-    Cloning into 'DI-NEON-participants.git'...
+    Cloning into 'DI-NEON-participants'...
     remote: Counting objects: 3808, done.
     remote: Total 3808 (delta 0), reused 0 (delta 0), pack-reused 3808
     Receiving objects: 100% (3808/3808), 2.92 MiB | 2.17 MiB/s, done.
@@ -148,7 +153,7 @@ directory.
     # view directory contents
     $ ls
 
-Next, navigate to your copy of the  data institute repo using `cd` or change
+Next, navigate to your copy of the Data Institute repo using `cd` or change
 directory:
 
     # navigate to the NEON participants repository
@@ -163,7 +168,7 @@ directory:
     _config.yml		_site			institute-materials
     _data			assets			org
 
-Alternatively, we can view the local repo `DI-NEON-participants` in a finder (Mac)
+Alternatively, we can view the local repo `DI-NEON-participants` in a Finder (Mac)
 or Windows Explorer (Windows) window. Simply open your Documents in a window and
 navigate to the new local repo.
 
@@ -171,10 +176,12 @@ Using either method, we can see that the file structure of our cloned repo
 exactly mirrors the file structure of our forked GitHub repo.
 
 <div id="ds-dataTip" markdown="1">
+
 **Thought Question:**
 Is the cloned version of this repo that you just created on your laptop, a
 direct copy of the NEON central repo -OR- of your forked version of the NEON
 central repo?
+
 </div>
 
 
@@ -188,7 +195,7 @@ In shell:
 
 * `git clone URLhere`
 
-Note: that you can copy the URL of your repository directly from GitHub.
+Note that you can copy the URL of your repository directly from GitHub.
 
 ****
 

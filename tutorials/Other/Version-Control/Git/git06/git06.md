@@ -11,15 +11,16 @@ topics: data-management, rep-sci
 languagesTool: git
 dataProduct:
 code1:
-tutorialSeries: [git-github]
+tutorialSeries: git-github
 urlTitle: github-pull-requests
 
 ---
 
-This tutorial covers adding new edits or contents from your forked repo on github.com 
-and a central repo.
+This tutorial covers adding new edits or contents from your forked repo on github.com
+to a central repo.
 
 <div id="ds-objectives" markdown="1">
+
 ## Learning Objectives
 At the end of this activity, you will be able to:
 
@@ -33,7 +34,7 @@ At the end of this activity, you will be able to:
 * <a href="http://rogerdudler.github.io/git-guide/files/git_cheat_sheet.pdf" target="_blank"> Diagram of Git Commands: </a>
 this diagram includes more commands than we will
 learn in this series.
-* <a href="https://help.github.com/articles/good-resources-for-learning-git-and-github/" target="_blank"> GitHub Help Learning Git resources </a>
+* <a href="https://docs.github.com/en/get-started/start-your-journey/git-and-github-learning-resources" target="_blank"> GitHub Docs: Git and GitHub learning resources </a>
 
 </div>
 
@@ -46,17 +47,17 @@ our github.com account.
  the changes.
 4. We've **pushed** those changes back up to our forked repo on github.com.
 
-Once you've forked and cloned a repo, you are all setup to work on your project.
+Once you've forked and cloned a repo, you are all set up to work on your project.
 You won't need to repeat those steps.
 
 
 <figure class="half">
-	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/git-fork-clone-flow.png">
-	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/git-fork-clone-flow.png" width="70%"
+	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/git-fork-clone-flow.png">
+	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/git-fork-clone-flow.png" width="70%"
 	alt="Graphic showing the entire workflow after you have forked and cloned the repository. Submitting a pull request is the last step.">
 	</a>
-	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/pre-institute-content/pre-institute2-git/git-fork-loop.png">
-	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/pre-institute-content/pre-institute2-git/git-fork-loop.png" width="70%"
+	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/git-fork-loop.png">
+	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/git-fork-loop.png" width="70%"
 	alt="Graphic showing the entire workflow once a repository has been established. Submitting a pull request is the last step.">
 	</a>
 	<figcaption> When you want to add materials from your repo to the central repo, 
@@ -73,8 +74,8 @@ information from your forked repo to the central repo in GitHub is done using a
 **pull request**.
 
 <figure>
-	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/git-push-pr.png">
-	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/git-push-pr.png"
+	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/git-push-pr.png">
+	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/git-push-pr.png"
 	alt="Graphic showing the entire workflow once a repository has been established. The graphic to the left highlights the process of syncing changes made and committed to the repository from your local computer. This is done by using the git push command, which updates the fork on your github.com account with the changes made in your local repository. The graphic to the right highlights the last step of the process, which is submitting a pull request.">
 	</a>
 	<figcaption>LEFT: To sync changes made and committed to the repo from your
@@ -87,6 +88,7 @@ information from your forked repo to the central repo in GitHub is done using a
 
 
 <div id="ds-dataTip" markdown="1">
+
  <i class="fa fa-star"></i> **Data Tip:**
  A pull request to another repo is similar to a "push". However it allows
  for a few things:
@@ -107,16 +109,14 @@ information from your forked repo to the central repo in GitHub is done using a
 
  </div>
 
-## Adding to a Repo Using Pull Requests
-
 ## Pull Requests in GitHub
 
 #### Step 1 - Start Pull Request
 To start a pull request, click the pull request button on the main repo page.
 
  <figure>
-	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/Git-ForkScreenshot-PR.png">
-	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/Git-ForkScreenshot-PR.png"
+	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/Git-ForkScreenshot-PR.png">
+	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/Git-ForkScreenshot-PR.png"
 	alt="Screenshot of the NEON Data Institute participant repository on github.com highlighting the location of the new pull request button.">
 	</a>
 	<figcaption> Location of the Pull Request button on a fork of the NEON
@@ -150,16 +150,16 @@ we must add from the head to the base.
 
 #### Step 3 - Verify Changes
 When you compare two repos in a pull request page, git will provide an overview
-of the differences (diffs) between the files (if the file is a binary file, like 
-code. Non-binary files will just show up as a fully new file if it had any changes).
+of the differences (diffs) between the files. Text files, like code, show line-by-line changes. Binary
+files, like images, will just show up as a fully new file if they had any changes.
 Look over the changes and make sure nothing looks surprising.
 
  <figure>
-	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/Git-PRscreenshot-diffs.png">
-	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/Git-PRscreenshot-diffs.png"
-		alt="Screenshot of the split view showing differences between the older document on the left and the newer document on the right. Deletions are highlited in red, and additions are highlighted in green. Also, pull request diffs view can be changed between unified and split views using the toggle button at the top right of the window pane.">
+	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/Git-PRscreenshot-diffs.png">
+	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/Git-PRscreenshot-diffs.png"
+		alt="Screenshot of the split view showing differences between the older document on the left and the newer document on the right. Deletions are highlighted in red, and additions are highlighted in green. Also, pull request diffs view can be changed between unified and split views using the toggle button at the top right of the window pane.">
 	</a>
-	<figcaption> In this split view, shows the differences between the older (LEFT)
+	<figcaption> This split view shows the differences between the older (LEFT)
 	and newer (RIGHT) document. Deletions are highlighted in red and additions
 	are highlighted in green.
 	Pull request diffs view can be changed between unified and split (arrow).
@@ -177,25 +177,25 @@ Give your pull request a title and write a brief description of your changes.
 When you’re done with your message, click Create pull request!
 
  <figure>
-	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/Git-PRscreenshot-titlePR-fork.png">
-	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/Git-PRscreenshot-titlePR-fork.png"
+	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/Git-PRscreenshot-titlePR-fork.png">
+	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/Git-PRscreenshot-titlePR-fork.png"
 	alt="Screenshot of an open pull request window highlighting the importance that all pull request titles should be concise and descriptive.">
 	</a>
-	<figcaption> All pull requests titles should be concise and descriptive of
+	<figcaption> All pull request titles should be concise and descriptive of
 	the content in the pull request. More detailed notes can be left in the comments
 	box.
 	Source: National Ecological Observatory Network (NEON)
 	</figcaption>
 </figure>
 
-Check out the repo name up at the top (in your repo and in screenshot above)
+Check out the repo name up at the top (in your repo and in the screenshot above).
 When creating the pull request you will be automatically transferred to the base
 repo. Since the central repo was the base, github will automatically transfer 
 you to the central repo landing page.
 
 
 #### Step 6 - Merge Pull Request
-In this final step, it’s time to merge your changes in the
+In this final step, it’s time to merge your changes into the
 **NEONScience/DI-NEON-participants** repo. 
 
 NOTE 1: You are only able to merge a pull request in a repo that you have
@@ -205,12 +205,12 @@ NOTE 2: When collaborating, it is generally poor form to merge your own Pull Req
 better to tag (@username) a collaborator in the comments so they know you want 
 them to look at it. They can then review and, if acceptable, merge it.  
 
-To merge, your (or someone else's PR click the green "Merge Pull Request" 
-button to "accept" or merge the updated commits in the central repo into your 
+To merge your (or someone else's) PR, click the green "Merge Pull Request"
+button to "accept" or merge the updated commits from the fork into the central
 repo. Then click **Confirm Merge**.
 
 
-We now synced our forked repo with the central NEON Repo. The next step in working 
+We have now synced our forked repo with the central NEON Repo. The next step in working 
 in a GitHub workflow is to transfer any changes in the central repository into 
 your local repo so you can work with them.
 
@@ -220,14 +220,14 @@ your local repo so you can work with them.
 ## Data Institute Activity: Submit Pull Request for Week 2 Assignment
 
 Submit a pull request containing the `.md` file that you created in this
-tutorial-series series. Before you submit your PR, review the
-<a href="https://www.neonscience.org/git-assignment">Week 2 Assignment page</a>.
-To ensure you have all of the required elements in your .md file.
+tutorial series. Before you submit your PR, review the
+<a href="https://www.neonscience.org/git-assignment">Week 2 Assignment page</a>
+to ensure you have all of the required elements in your .md file.
 
 To submit your PR:
 
-Repeat the pull request steps above, with the base and head switched. Your base
-will be the NEON central repo and your HEAD will be YOUR forked repo:
+Repeat the pull request steps above. Your base
+will be the NEON central repo and your head will be YOUR forked repo:
 
 * base fork: **NEONScience/DI-NEON-participants**
 * head fork: **YOUR-USER-NAME/DI-NEON-participants**

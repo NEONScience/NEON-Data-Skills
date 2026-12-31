@@ -11,7 +11,7 @@ topics: data-management, rep-sci
 languagesTool: git
 dataProduct:
 code1:
-tutorialSeries: [git-github]
+tutorialSeries: git-github
 urlTitle: intro-git-version-control
 ---
 
@@ -19,6 +19,7 @@ In this page, you will be introduced to the importance of version control in
 scientific workflows.  
 
 <div id="ds-objectives" markdown="1">
+
 ## Learning Objectives
 At the end of this activity, you will be able to:
 
@@ -31,7 +32,7 @@ At the end of this activity, you will be able to:
 
 The text and graphics in the first three sections were borrowed, with some
 modifications, from
-<a href="http://swcarpentry.github.io/git-novice/" target="_blank"> Software Carpentry's Version Control with Git lessons</a>.
+<a href="https://swcarpentry.github.io/git-novice/" target="_blank"> Software Carpentry's Version Control with Git lessons</a>.
 
 ## What is Version Control?
 
@@ -40,17 +41,17 @@ It also allows us to revert changes to a previous point in time.
 
 
 <figure>
-	<a href="http://www.phdcomics.com/comics/archive/phd101212s.gif">
-	<img src="http://www.phdcomics.com/comics/archive/phd101212s.gif"
+	<a href="https://phdcomics.com/comics/archive/phd101212s.gif">
+	<img src="https://phdcomics.com/comics/archive/phd101212s.gif"
 	alt="Cartoon showing a graduate student and his advisor going through several iterations, and respective changes to the name, of a document.">
 	</a>
 	<figcaption> Many of us have used the "append a date" to a file name version
  of version control at some point in our lives.  Source: "Piled Higher and
-Deeper" by Jorge Cham <a href="http://www.phdcomics.com" target="_blank"> www.phdcomics.com</a>
+Deeper" by Jorge Cham <a href="https://phdcomics.com" target="_blank"> www.phdcomics.com</a>
 	</figcaption>
 </figure>
 
-## Types of Version control
+## Types of Version Control
 
 There are many forms of version control. Some not as good:
 
@@ -65,8 +66,10 @@ Some better:
 
 
 <div id="ds-dataTip" markdown="1">
+
 **Thought Question:** Do you currently implement
 any form of version control in your work?
+
 </div>
 
 ## More Resources:
@@ -87,20 +90,22 @@ overwriting something important. It also allows two people working on the same
 document to efficiently combine ideas and changes.
 
 <div id="ds-dataTip" markdown="1">
+
 **Thought Questions:** Think of a specific time when
 you weren’t using version control that it would have been useful.
 
-* Why would version control have been helpful to your project & work flow?  
+* Why would version control have been helpful to your project & workflow?  
 * What were the consequences of not having a version control system in place?
+
 </div>
 
-## How Version Control Systems Works
+## How Version Control Systems Work
 
 ### Simple Version Control Model
 
 A version control system keeps track of what has changed in one or more files
-over time. The way this tracking occurs, is slightly different between various
-version control tools including `git`, `mercurial` and `svn`. However the
+over time. The way this tracking occurs is slightly different between various
+version control tools including `git`, `mercurial` and `svn`. However, the
 principle is the same.
 
 Version control systems begin with a base version of a document. They then
@@ -109,13 +114,13 @@ as a tape: if you rewind the tape and start at the base document, then you can
 play back each change and end up with your latest version.
 
  <figure>
-	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/SWC_Git_play-changes.svg">
-	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/SWC_Git_play-changes.svg"
+	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/SWC_Git_play-changes.svg">
+	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/SWC_Git_play-changes.svg"
 alt="Graphic showing how a version control system saves changes to a document, sequentially, as you add and commit them to the system.">
 	</a>
 	<figcaption> A version control system saves changes to a document, sequentially,
   as you add and commit them to the system.
-	Source: <a href="http://swcarpentry.github.io/git-novice/01-basics" target="_blank"> Software Carpentry </a>
+	Source: <a href="https://swcarpentry.github.io/git-novice/01-basics.html" target="_blank"> Software Carpentry </a>
 	</figcaption>
 </figure>
 
@@ -127,30 +132,30 @@ The benefit of version control when you are in a collaborative environment is th
 two users can make independent changes to the same document.
 
  <figure>
-	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/SWC_Git_versions.svg">
-	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/SWC_Git_versions.svg"
+	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/SWC_Git_versions.svg">
+	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/SWC_Git_versions.svg"
 alt="Graphic showing how different versions of the same document can be saved within a version control system.">
 	</a>
 	<figcaption> Different versions of the same document can be saved within a
   version control system.
-	Source: <a href="http://swcarpentry.github.io/git-novice/01-basics" target="_blank"> Software Carpentry </a>
+	Source: <a href="https://swcarpentry.github.io/git-novice/01-basics.html" target="_blank"> Software Carpentry </a>
 	</figcaption>
 </figure>
 
-If there aren’t conflicts between the users changes (a conflict is an area
+If there aren’t conflicts between the users' changes (a conflict is an area
 where both users modified the same part of the same document in different
 ways) you can review two sets of changes on the same base document.
 
  <figure>
-	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/SWC_Git_merge.svg">
-	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/SWC_Git_merge.svg"
-	alt="Graphic showing how two sets of changes to the same bsae document can be reviewed together within a version control system if there are no conflicts.">
+	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/SWC_Git_merge.svg">
+	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/SWC_Git_merge.svg"
+	alt="Graphic showing how two sets of changes to the same base document can be reviewed together within a version control system if there are no conflicts.">
 	</a>
 	<figcaption>Two sets of changes to the same base document can be reviewed
 	together, within a version control system <strong> if </strong> there are no conflicts (areas
 	where both users <strong> modified the same part of the same document in different ways</strong>).
 	Changes submitted by both users can then be merged together.
-	Source: <a href="http://swcarpentry.github.io/git-novice/01-basics" target="_blank"> Software Carpentry </a>
+	Source: <a href="https://swcarpentry.github.io/git-novice/01-basics.html" target="_blank"> Software Carpentry </a>
 	</figcaption>
 </figure>
 
@@ -165,15 +170,15 @@ GitHub uses a distributed version control model. This means that there can be
 many copies (or forks in GitHub world) of the repository.
 
 <figure>
- <a href="https://git-scm.com/book/en/v2/book/01-introduction/images/distributed.png">
- <img src="https://git-scm.com/book/en/v2/book/01-introduction/images/distributed.png" width="70%"
+ <a href="https://git-scm.com/book/en/v2/images/distributed.png">
+ <img src="https://git-scm.com/book/en/v2/images/distributed.png" width="70%"
  alt="Graphic showing one of the advantages of using a distributed version control system. In a version control system, there are many copies of the repository, thus if any server or computer dies, any of the client repositories can be copied and used to restore the data.">
  </a>
  <figcaption>One advantage of a distributed version control system is that there
  are many copies of the repository. Thus, if any server or computer dies, any of
   the client repositories can be copied and used to restore the data! Every clone
   (or fork) is a full backup of all the data.
- Source: <a href="https://git-scm.com/book/en/v2/book/01-introduction/images/distributed.png" target="_blank"> Pro Git by Scott Chacon & Ben Straub </a>
+ Source: <a href="https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control" target="_blank"> Pro Git by Scott Chacon & Ben Straub </a>
  </figcaption>
 </figure>
 
@@ -184,13 +189,13 @@ Sue and Eve) has their own copy of the repository and can contribute to the cent
 copy of the repository at any time.
 
 <figure>
- <a href="http://betterexplained.com/wp-content/uploads/version_control/distributed/distributed_example.png">
- <img src="http://betterexplained.com/wp-content/uploads/version_control/distributed/distributed_example.png"
- alt="Graphic showing an example of the use of a distributed version control system. In this example, Joe, Sue, and Eve are all working together to update a central repository. Each user has their own copy of the repository, and can contribute to the central repository at a any time.">
+ <a href="https://betterexplained.com/wp-content/uploads/version_control/distributed/distributed_example.png">
+ <img src="https://betterexplained.com/wp-content/uploads/version_control/distributed/distributed_example.png"
+ alt="Graphic showing an example of the use of a distributed version control system. In this example, Joe, Sue, and Eve are all working together to update a central repository. Each user has their own copy of the repository, and can contribute to the central repository at any time.">
  </a>
  <figcaption>Distributed version control models allow many users to
 contribute to the same central document.
- Source: <a href="http://betterexplained.com/wp-content/uploads/version_control/distributed/distributed_example.png" target="_blank"> Better Explained </a>
+ Source: <a href="https://betterexplained.com/articles/intro-to-distributed-version-control-illustrated/" target="_blank"> Better Explained </a>
  </figcaption>
 </figure>
 
@@ -209,15 +214,15 @@ will do your work locally on your laptop.
 4. When you are ready to submit your changes to the NEON repository, you will:
    * Sync your local copy of the repository with NEON's central
 repository so you have the most up to date version, and then,
-   * Push the changes you made to your local copy (or fork) of the repository to
-NEON's main repository.
+   * Push the changes you made in your local copy to your fork on GitHub, and then
+submit a pull request to NEON's central repository.
 
 Each participant in the institute will be contributing to the NEON central
 repository using the same workflow! Pretty cool stuff.
 
  <figure>
-	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/git-fork-clone-flow.png">
-	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/git-fork-clone-flow.png" width="70%"
+	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/git-fork-clone-flow.png">
+	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/git-fork-clone-flow.png" width="70%"
 	alt="Graphic showing the workflow of working with the NEON central repository. Workflow includes: Forking or creating a copy of the central repository into your personal github account. Cloning your fork to your local computer, where you can make edits. Pushing or transferring those edits back to your local fork, and submitting a pull request to update the central repository.">
 	</a>
 	<figcaption>The NEON central repository is the final working version of our
@@ -225,7 +230,7 @@ repository using the same workflow! Pretty cool stuff.
 	into your github.com account. You can then copy or <code>clone</code> your
 	fork, to your local computer where you can make edits. When you are done
 	working, you can push or transfer those edits back to your local fork. When
-	you are read to update the NEON central repository, you submit a pull
+	you are ready to update the NEON central repository, you submit a pull
 	request. We will walk through the steps of this workflow over the
 	next few lessons.
 	Source: National Ecological Observatory Network (NEON)
@@ -237,7 +242,7 @@ Let's get some terms straight before we go any further.
 
 * **Central repository** - the central repository is what all participants will
 add to. It is the "final working version" of the project.
-* **Your forked repository** - is a "personal” working copy of the
+* **Your forked repository** - is a "personal" working copy of the
 central repository stored in your GitHub account. This is called a fork.
 When you are happy with your work, you update your repo from the central repo,
 then you can update your changes to the central NEON repository.
@@ -245,14 +250,16 @@ then you can update your changes to the central NEON repository.
 own computer. You will most often do all of your work locally on your computer.
 
 <div id="ds-dataTip" markdown="1">
+
 <i class="fa fa-star"></i> **Data Tip:** Other Workflows -- There are many other
 git workflows.
-<a href="https://ru.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow" target="_blank">Read more about other workflows</a>.
+<a href="https://www.atlassian.com/git/tutorials/comparing-workflows" target="_blank">Read more about other workflows</a>.
 This resource mentions Bitbucket, another web-based hosting service like GitHub.
+
 </div>
 
 ## Additional Resources:
-Further documentation for and how-to-use direction for Git, is provided by the
-<a href="https://git-scm.com/doc " target="_blank" >Git Pro version 2 book by Scott Chacon and Ben Straub </a>,
-available in print or online. If you enjoy learning from videos, the site hosts
-several.
+Further documentation and how-to directions for Git are provided in the
+<a href="https://git-scm.com/book/en/v2" target="_blank">Pro Git book (2nd edition) by Scott Chacon and Ben Straub</a>,
+available in print or online. If you enjoy learning from videos, the Git website also hosts
+<a href="https://git-scm.com/videos" target="_blank">several introductory videos</a>.
