@@ -41,8 +41,8 @@ By forking the NEON repo, we created a copy of it in our github.com account.
 
 
 <figure>
- <a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/git_fork_emphasis.png">
- <img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/git_fork_emphasis.png" width="70%"
+ <a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/git_fork_emphasis.png">
+ <img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/git_fork_emphasis.png" width="70%"
  alt="Graphic showing a fork of the central repository, which creates an exact copy of the repository in our own github account.">
  </a>
  <figcaption>When you fork a repository on the github.com website, you are creating a
@@ -57,8 +57,8 @@ Now we will learn how to create a local version of our forked repo on our
 laptop, so that we can efficiently add to and edit repo content.
 
 <figure>
- <a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/git_clone.png">
- <img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/git_clone.png" width="70%"
+ <a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/git_clone.png">
+ <img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/git_clone.png" width="70%"
  alt="Graphic showing the workflow of creating a clone from the forked copy of the central repository, which creates an exact copy of the forked repository to your own computer. This process allows you to make edits to the documents on your own computer, and also serves as another backup of the materials.">
  </a>
  <figcaption>When you clone a repository to your local computer, you are creating a
@@ -79,8 +79,8 @@ this should be `YOUR-USER-NAME/DI-NEON-participants`.
 2. Click on the **Clone or Download** dropdown button and copy the URL of the repo.
 
  <figure>
-	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/Git-ForkScreenshot-clone.png">
-	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/Git-ForkScreenshot-clone.png"
+	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/Git-ForkScreenshot-clone.png">
+	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/Git-ForkScreenshot-clone.png"
 	alt="Screenshot of the NEON Data Institute forked repository on your personal github.com account. The image highlights the clone or download button, which allows you to copy the URL that you will need to clone the repository or download the files in the repository as a .zip file.">
 	</a>
 	<figcaption>The clone or download drop down allows you to copy the URL that

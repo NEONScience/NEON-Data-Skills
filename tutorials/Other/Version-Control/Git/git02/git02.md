@@ -112,8 +112,8 @@ acceptance. We will explore pull requests more in the <a href="https://www.neons
 Git 06 tutorial.</a>
 
  <figure>
-	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/Git-MasterScreenshot-tabs.png">
-	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/Git-MasterScreenshot-tabs.png"
+	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/Git-MasterScreenshot-tabs.png">
+	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/Git-MasterScreenshot-tabs.png"
 	alt="Screenshot of the NEON Data Institute central repository on github.com highlighting the search bar, and six tabs below the repository name including: Code, Issues, Pull Request, Pulse, Graphics, and Settings.">
 	</a>
 	<figcaption> Screenshot of the NEON Data Institute central repository (note, 
@@ -144,8 +144,8 @@ copy of the repo that you create in **your account**. You can fork any repo at
 any time by clicking the fork button in the upper right hand corner on github.com.
 
  <figure>
-	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/GitHubGuides_Bootcamp-Fork.png">
-	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/GitHubGuides_Bootcamp-Fork.png" width="70%"
+	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/GitHubGuides_Bootcamp-Fork.png">
+	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/GitHubGuides_Bootcamp-Fork.png" width="70%"
 	alt="Graphic showing the fork button as it appears on the upper right hand corner of the github website.">
 	</a>
 	<figcaption> Click on the "Fork" button to fork any repo. Source:
@@ -154,8 +154,8 @@ any time by clicking the fork button in the upper right hand corner on github.co
 </figure>
 
 <figure>
- <a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/git_fork_emphasis.png">
- <img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/git_fork_emphasis.png" width="70%"
+ <a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/git_fork_emphasis.png">
+ <img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/git_fork_emphasis.png" width="70%"
  alt="Graphic showing a fork of the central repository, which creates an exact copy of the repository in our own github account.">
  </a>
  <figcaption>When we fork a repo in github.com, we are telling Git to create an

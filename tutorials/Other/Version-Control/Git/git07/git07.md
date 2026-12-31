@@ -57,12 +57,12 @@ local repo by setting up the local repo as a "remote". A "remote" repo is any
 repo which is not the repo that you are currently working in. 
 
 <figure class="half">
-	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/git-fork-clone-flow.png">
-	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/git-fork-clone-flow.png" width="70%"
+	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/git-fork-clone-flow.png">
+	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/git-fork-clone-flow.png" width="70%"
 	alt="Graphic showing the entire workflow after you have forked and cloned the repository. You will fork and clone the repository only once.">
 	</a>
-	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/pre-institute-content/pre-institute2-git/git-fork-loop.png">
-	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/pre-institute-content/pre-institute2-git/git-fork-loop.png" width="70%"
+	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/git-fork-loop.png">
+	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/git-fork-loop.png" width="70%"
 	alt="Graphic showing the entire workflow once a repository has been established. Subsequent updates to the forked repository from the central repository will be made by setting it up as a remote and pulling from it using the git pull command.">
 	</a>
 	<figcaption>LEFT: You will fork and clone a repo only <strong> once </strong>. RIGHT: After that,
@@ -140,8 +140,7 @@ First, navigate to the desired directory.
 
     $ git remote add upstream https://github.com/NEONScience/DI-NEON-participants.git
 
-Here you are identifying that is is a git command with `git` and then that you 
-are adding an upstream remote with the given URL.  
+Here you are adding an upstream remote with the given URL.  
 
 
 

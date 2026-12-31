@@ -58,8 +58,8 @@ using `git push`.
 
 
 <figure>
-	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/git-add-commit.png">
-	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/git-add-commit.png"
+	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/git-add-commit.png">
+	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/git-add-commit.png"
 	alt="Graphic showing distributed version control workflow. After the repository has been cloned to your local computeryou can work on any file in the repository. You can use git pull to pull changes in your fork on github.com to your computer to ensure both repositories are in sync. Edits to the file on your computer will not be recognized by Git until you add and commit them as tracked changes in your repository.">
 	</a>
 	<figcaption>After a Git repo has been cloned locally, you can now work on
@@ -205,8 +205,8 @@ in the shell. This allows you to keep track of change that you've made and what
 ## Why Add, then Commit?
 
  <figure>
-	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/SWC_git-staging-area.svg">
-	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/SWC_git-staging-area.svg"
+	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/SWC_git-staging-area.svg">
+	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/SWC_git-staging-area.svg"
 	alt="Graphic showing the workflow of using the git add and git commit command. You can think of Git as taking snapshots of changes over the
 life of a project. Git add specifies what will go in a snapshot, and git commit then actually takes the snapshot and makes a permanent record of it.">
 	</a>
@@ -301,8 +301,8 @@ line on your computer, there in the same directory (**participants/pre-institute
 laptop?
 
  <figure>
-	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/Git-ForkScreenshot-file.png">
-	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/dev-aten/graphics/reproducible-science/Git-ForkScreenshot-file.png"
+	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/Git-ForkScreenshot-file.png">
+	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/Git-ForkScreenshot-file.png"
 	alt="Screenshot of a forked NEON Data Instituterepository on github.com displaying an example .md file within the repository.">
 	</a>
 	<figcaption>An example .md file located within the
