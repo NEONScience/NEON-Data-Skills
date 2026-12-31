@@ -37,10 +37,10 @@ fundamental to using a wide range of other powerful tools and computing
 resources (including “high-performance computing” supercomputers). 
 
 This section is an abbreviated form of 
-<a href="http://swcarpentry.github.io/shell-novice/" target="_blank">Software Carpentry’s The Unix Shell for Novices</a> 
+<a href="https://swcarpentry.github.io/shell-novice/" target="_blank">Software Carpentry’s The Unix Shell for Novices</a> 
 workshop lesson series. Content and wording (including all the above) is heavily
 copied and credit is due to those creators 
-(<a href="https://github.com/swcarpentry/shell-novice/blob/gh-pages/AUTHORS" target="_blank">full author list</a>).
+(<a href="https://github.com/swcarpentry/shell-novice/blob/main/AUTHORS" target="_blank">full author list</a>).
 
 Our goal with shell is to:
 
@@ -188,7 +188,7 @@ data/  elements/  GitHub/  animals.txt  planets.txt  sunspot.txt
 <div id="ds-dataTip" markdown="1">
 
 <i class="fa fa-star"></i> **Data Tip:** This material is a much abbreviated form of the 
-<a href="http://swcarpentry.github.io/shell-novice/" target="_blank"> Software Carpentry Unix Shell for Novices</a>
+<a href="https://swcarpentry.github.io/shell-novice/" target="_blank"> Software Carpentry Unix Shell for Novices</a>
 workshop. Want a better understanding of shell? Check out the full series!
 
 </div>
@@ -217,7 +217,7 @@ If you get an error, Git isn’t installed correctly. Reinstall and repeat.
 Now that we know Git is correctly installed, we can get it set up to work with. 
 
 The text below is modified slightly from 
-<a href="http://swcarpentry.github.io/git-novice/02-setup/" target="_blank"> Software Carpentry's Setting up Git lesson</a>. 
+<a href="https://swcarpentry.github.io/git-novice/02-setup.html" target="_blank"> Software Carpentry's Setting up Git lesson</a>. 
 
 When we use Git on a new computer for the first time, we need to configure a 
 few things. Below are a few examples of configurations we will set as we get 
@@ -274,7 +274,7 @@ about version control and how Git & GitHub work.
 <div id="ds-dataTip" markdown="1">
 
 <i class="fa fa-star"></i> **Data Tip:** 
-<a href="https://desktop.github.com/" target="_blank"> GitHub Desktop </a>
+<a href="https://github.com/apps/desktop" target="_blank"> GitHub Desktop </a>
 is a GUI (one of many) for 
 using GitHub that is free and available for both Mac and Windows operating 
 systems. In NEON Data Skills workshops & Data Institutes we will only teach how to 

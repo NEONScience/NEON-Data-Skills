@@ -40,7 +40,7 @@ At the end of this activity, you will be able to:
 * <a href="http://rogerdudler.github.io/git-guide/files/git_cheat_sheet.pdf" target="_blank"> Diagram of Git Commands </a>
 -- this diagram includes more commands than we will
 learn in this series but includes all that we use for our standard workflow.
-* <a href="https://help.github.com/articles/good-resources-for-learning-git-and-github/" target="_blank"> GitHub Help Learning Git resources </a>
+* <a href="https://docs.github.com/en/get-started/start-your-journey/git-and-github-learning-resources" target="_blank"> GitHub Docs: Git and GitHub learning resources </a>
 * <a href="https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell" target="_blank"> Information on branches in Git</a>
 -- we do not focus on the use of branches in Git or GitHub, however, if you want
 more information on this structure, this Git documentation may be of use.
@@ -221,7 +221,7 @@ life of a project. Git add specifies what will go in a snapshot, and git commit 
 life of a project. <code> git add</code> specifies what will go in a snapshot (putting things
  in the staging area), and <code> git commit </code> then actually takes the snapshot and
  makes a permanent record of it (as a commit). Image and caption source:
-<a href="http://swcarpentry.github.io/git-novice/04-changes/" target="_blank"> Software Carpentry</a>
+<a href="https://swcarpentry.github.io/git-novice/04-changes.html" target="_blank"> Software Carpentry</a>
 	</figcaption>
 </figure>
 
@@ -297,7 +297,7 @@ in it instead of "mjones01".
 
 <i class="fa fa-star"></i> **Data Tip:** You can use Git and connect to GitHub
 directly in the RStudio interface. If interested, read
-<a href="http://www.r-bloggers.com/rstudio-and-github/" target="_blank">this R-bloggers How-To</a>.
+<a href="https://www.r-bloggers.com/2015/07/rstudio-and-github/" target="_blank">this R-bloggers How-To</a>.
 
 </div>
 

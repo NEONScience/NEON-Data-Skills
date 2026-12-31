@@ -99,7 +99,7 @@ Heading one is 1 pound sign, heading two is 2 pound signs, etc., as follows:
 
 
 For a more thorough list of markdown syntax, please read this
-<a href="https://guides.github.com/features/mastering-markdown/" target="_blank">GitHub Guide on Markdown</a>.
+<a href="https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax" target="_blank">GitHub Docs guide to Markdown syntax</a>.
 
 <div id="ds-dataTip" markdown="1">
 	

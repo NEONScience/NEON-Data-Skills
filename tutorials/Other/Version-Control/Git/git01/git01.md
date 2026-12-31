@@ -11,7 +11,7 @@ topics: data-management, rep-sci
 languagesTool: git
 dataProduct:
 code1:
-tutorialSeries: [git-github]
+tutorialSeries: git-github
 urlTitle: intro-git-version-control
 ---
 
@@ -32,7 +32,7 @@ At the end of this activity, you will be able to:
 
 The text and graphics in the first three sections were borrowed, with some
 modifications, from
-<a href="http://swcarpentry.github.io/git-novice/" target="_blank"> Software Carpentry's Version Control with Git lessons</a>.
+<a href="https://swcarpentry.github.io/git-novice/" target="_blank"> Software Carpentry's Version Control with Git lessons</a>.
 
 ## What is Version Control?
 
@@ -41,13 +41,13 @@ It also allows us to revert changes to a previous point in time.
 
 
 <figure>
-	<a href="http://www.phdcomics.com/comics/archive/phd101212s.gif">
-	<img src="http://www.phdcomics.com/comics/archive/phd101212s.gif"
+	<a href="https://phdcomics.com/comics/archive/phd101212s.gif">
+	<img src="https://phdcomics.com/comics/archive/phd101212s.gif"
 	alt="Cartoon showing a graduate student and his advisor going through several iterations, and respective changes to the name, of a document.">
 	</a>
 	<figcaption> Many of us have used the "append a date" to a file name version
  of version control at some point in our lives.  Source: "Piled Higher and
-Deeper" by Jorge Cham <a href="http://www.phdcomics.com" target="_blank"> www.phdcomics.com</a>
+Deeper" by Jorge Cham <a href="https://phdcomics.com" target="_blank"> www.phdcomics.com</a>
 	</figcaption>
 </figure>
 
@@ -120,7 +120,7 @@ alt="Graphic showing how a version control system saves changes to a document, s
 	</a>
 	<figcaption> A version control system saves changes to a document, sequentially,
   as you add and commit them to the system.
-	Source: <a href="http://swcarpentry.github.io/git-novice/01-basics" target="_blank"> Software Carpentry </a>
+	Source: <a href="https://swcarpentry.github.io/git-novice/01-basics.html" target="_blank"> Software Carpentry </a>
 	</figcaption>
 </figure>
 
@@ -138,7 +138,7 @@ alt="Graphic showing how different versions of the same document can be saved wi
 	</a>
 	<figcaption> Different versions of the same document can be saved within a
   version control system.
-	Source: <a href="http://swcarpentry.github.io/git-novice/01-basics" target="_blank"> Software Carpentry </a>
+	Source: <a href="https://swcarpentry.github.io/git-novice/01-basics.html" target="_blank"> Software Carpentry </a>
 	</figcaption>
 </figure>
 
@@ -155,7 +155,7 @@ ways) you can review two sets of changes on the same base document.
 	together, within a version control system <strong> if </strong> there are no conflicts (areas
 	where both users <strong> modified the same part of the same document in different ways</strong>).
 	Changes submitted by both users can then be merged together.
-	Source: <a href="http://swcarpentry.github.io/git-novice/01-basics" target="_blank"> Software Carpentry </a>
+	Source: <a href="https://swcarpentry.github.io/git-novice/01-basics.html" target="_blank"> Software Carpentry </a>
 	</figcaption>
 </figure>
 
@@ -178,7 +178,7 @@ many copies (or forks in GitHub world) of the repository.
  are many copies of the repository. Thus, if any server or computer dies, any of
   the client repositories can be copied and used to restore the data! Every clone
   (or fork) is a full backup of all the data.
- Source: <a href="https://git-scm.com/book/en/v2/images/distributed.png" target="_blank"> Pro Git by Scott Chacon & Ben Straub </a>
+ Source: <a href="https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control" target="_blank"> Pro Git by Scott Chacon & Ben Straub </a>
  </figcaption>
 </figure>
 
@@ -189,13 +189,13 @@ Sue and Eve) has their own copy of the repository and can contribute to the cent
 copy of the repository at any time.
 
 <figure>
- <a href="http://betterexplained.com/wp-content/uploads/version_control/distributed/distributed_example.png">
- <img src="http://betterexplained.com/wp-content/uploads/version_control/distributed/distributed_example.png"
+ <a href="https://betterexplained.com/wp-content/uploads/version_control/distributed/distributed_example.png">
+ <img src="https://betterexplained.com/wp-content/uploads/version_control/distributed/distributed_example.png"
  alt="Graphic showing an example of the use of a distributed version control system. In this example, Joe, Sue, and Eve are all working together to update a central repository. Each user has their own copy of the repository, and can contribute to the central repository at any time.">
  </a>
  <figcaption>Distributed version control models allow many users to
 contribute to the same central document.
- Source: <a href="http://betterexplained.com/wp-content/uploads/version_control/distributed/distributed_example.png" target="_blank"> Better Explained </a>
+ Source: <a href="https://betterexplained.com/articles/intro-to-distributed-version-control-illustrated/" target="_blank"> Better Explained </a>
  </figcaption>
 </figure>
 
@@ -253,13 +253,13 @@ own computer. You will most often do all of your work locally on your computer.
 
 <i class="fa fa-star"></i> **Data Tip:** Other Workflows -- There are many other
 git workflows.
-<a href="https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow" target="_blank">Read more about other workflows</a>.
+<a href="https://www.atlassian.com/git/tutorials/comparing-workflows" target="_blank">Read more about other workflows</a>.
 This resource mentions Bitbucket, another web-based hosting service like GitHub.
 
 </div>
 
 ## Additional Resources:
 Further documentation and how-to directions for Git are provided in the
-<a href="https://git-scm.com/doc" target="_blank">Pro Git book (2nd edition) by Scott Chacon and Ben Straub</a>,
-available in print or online. If you enjoy learning from videos, the site hosts
-several.
+<a href="https://git-scm.com/book/en/v2" target="_blank">Pro Git book (2nd edition) by Scott Chacon and Ben Straub</a>,
+available in print or online. If you enjoy learning from videos, the Git website also hosts
+<a href="https://git-scm.com/videos" target="_blank">several introductory videos</a>.

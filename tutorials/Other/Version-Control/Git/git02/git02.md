@@ -38,12 +38,12 @@ repository it was created from.
 * <a href="http://rogerdudler.github.io/git-guide/files/git_cheat_sheet.pdf" target="_blank"> Diagram of Git Commands </a>
 -- this diagram includes more commands than we will
 learn in this series but includes all that we use for our standard workflow.
-* <a href="https://help.github.com/articles/good-resources-for-learning-git-and-github/" target="_blank"> GitHub Help Learning Git resources </a>
+* <a href="https://docs.github.com/en/get-started/start-your-journey/git-and-github-learning-resources" target="_blank"> GitHub Docs: Git and GitHub learning resources </a>
 
 </div>
 
 ## Create An Account
-If you do not already have a GitHub account, go to <a href="http://github.com" target="_blank" >GitHub </a> and sign up for
+If you do not already have a GitHub account, go to <a href="https://github.com" target="_blank" >GitHub </a> and sign up for
 your free account. Pick a username that you like! This username is what your
 colleagues will see as you work with them in GitHub and Git.
 
@@ -67,7 +67,7 @@ students.
 
 Let's first discuss the repository or "repo". The cool kids say repo, so we will
 jump on the git cool kid bandwagon and use "repo" from here on in. According to
-<a href="https://help.github.com/articles/github-glossary/" target="_blank"> the GitHub glossary</a>:
+<a href="https://docs.github.com/en/get-started/learning-about-github/github-glossary" target="_blank"> the GitHub glossary</a>:
 
 > A repository is the most basic element of GitHub. They're easiest to imagine
 as a project's folder. A repository contains all of the project files (including
@@ -152,7 +152,7 @@ any time by clicking the fork button in the upper right hand corner on github.co
 	alt="Graphic showing the fork button as it appears on the upper right hand corner of the github website.">
 	</a>
 	<figcaption> Click on the "Fork" button to fork any repo. Source:
-<a href="https://guides.github.com/activities/forking/" target="_blank">GitHub Guides</a>.  
+<a href="https://docs.github.com/en/get-started/exploring-projects-on-github/contributing-to-a-project" target="_blank">GitHub Docs</a> (originally from the retired GitHub Guides).  
 	</figcaption>
 </figure>
 

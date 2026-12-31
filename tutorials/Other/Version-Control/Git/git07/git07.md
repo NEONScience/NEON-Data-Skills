@@ -33,7 +33,7 @@ At the end of this activity, you will be able to:
 
 * <a href="http://rogerdudler.github.io/git-guide/files/git_cheat_sheet.pdf" target="_blank"> Diagram of Git Commands: </a>
 this diagram includes more commands than we will learn in this series.
-* <a href="https://help.github.com/articles/good-resources-for-learning-git-and-github/" target="_blank"> GitHub Help Learning Git resources </a>
+* <a href="https://docs.github.com/en/get-started/start-your-journey/git-and-github-learning-resources" target="_blank"> GitHub Docs: Git and GitHub learning resources </a>
 
 </div>
 
@@ -101,13 +101,13 @@ decide which edit was first and which was last, and therefore which edit should
 be in the most current copy. Hence the conflict.
 
 <figure>
-	<a href="https://developer.atlassian.com/blog/2015/01/a-better-pull-request/merge-conflict.png">
-	<img src="https://developer.atlassian.com/blog/2015/01/a-better-pull-request/merge-conflict.png"
+	<a href="https://swcarpentry.github.io/git-novice/fig/conflict.svg">
+	<img src="https://swcarpentry.github.io/git-novice/fig/conflict.svg"
 	alt="Graphic showing how merge conflicts may occur when updates are made. Merge conflicts occur when the same part of a script or document has been changed simultaneously and Git can't determine which change should be applied.">
 	</a>
 	<figcaption> Merge conflicts occur when the same part of a script or
 	document has been changed simultaneously and Git can’t determine which change should be
-	applied. Source: Atlassian
+	applied. Source: <a href="https://swcarpentry.github.io/git-novice/09-conflict.html" target="_blank"> Software Carpentry </a>
 	</figcaption>
 </figure>
 
