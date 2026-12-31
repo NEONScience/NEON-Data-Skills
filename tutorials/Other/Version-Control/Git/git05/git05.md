@@ -25,7 +25,7 @@ At the end of this activity, you will be able to:
 * Add new files or changes to existing files to your repo.
 * Document changes using the `commit` command with a message describing what has changed.
 * Describe the difference between `git add` and `git commit`.
-* Sync changes to your local repository with the repostored on GitHub.com.
+* Sync changes to your local repository with the repo stored on GitHub.com.
 * Use and interpret the output from the following commands:
   + `git status`
   + `git add`
@@ -40,7 +40,7 @@ At the end of this activity, you will be able to:
 -- this diagram includes more commands than we will
 learn in this series but includes all that we use for our standard workflow.
 * <a href="https://help.github.com/articles/good-resources-for-learning-git-and-github/" target="_blank"> GitHub Help Learning Git resources </a>
-* <a href="https://git-scm.com/book/en/v1/Git-Branching-What-a-Branch-Is" target="_blank"> Information on branches in Git</a>
+* <a href="https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell" target="_blank"> Information on branches in Git</a>
 -- we do not focus on the use of branches in Git or GitHub, however, if you want
 more information on this structure, this Git documentation may be of use.
 
@@ -60,7 +60,7 @@ using `git push`.
 <figure>
 	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/git-add-commit.png">
 	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/git-add-commit.png"
-	alt="Graphic showing distributed version control workflow. After the repository has been cloned to your local computeryou can work on any file in the repository. You can use git pull to pull changes in your fork on github.com to your computer to ensure both repositories are in sync. Edits to the file on your computer will not be recognized by Git until you add and commit them as tracked changes in your repository.">
+	alt="Graphic showing distributed version control workflow. After the repository has been cloned to your local computer you can work on any file in the repository. You can use git pull to pull changes in your fork on github.com to your computer to ensure both repositories are in sync. Edits to the file on your computer will not be recognized by Git until you add and commit them as tracked changes in your repository.">
 	</a>
 	<figcaption>After a Git repo has been cloned locally, you can now work on
 	any file in the repo. You use <code>git pull</code> to pull changes in your
@@ -88,7 +88,7 @@ The commands that you type into bash should look like the code below:
 
     # Change directory
     # The directory containing the git repo that you wish to work in.
-    $ cd ~/Documents/GitHub/neon-data-repository-2016
+    $ cd ~/Documents/GitHub/DI-NEON-participants
 
     # check the status of the repo
     $ git status
@@ -104,7 +104,7 @@ Output:
     Untracked files:
      (use "git add <file>..." to include in what will be committed)
 
-    _posts/ExampleFile.md
+    _posts/ExampleBioFile.md
 
 
 Let's make sense of the output of the `git status` command.
@@ -114,7 +114,7 @@ repo. Don't worry too much about branches just yet. We will work on the master b
 throughout the Data Institute.
 * `Changes not staged for commit:` This lists any file(s) that is/are currently
 being tracked by Git but have new **changes** that need to be added for Git to track.
-* `Untracked file:` These are all **new files** that have never been added to or
+* `Untracked files:` These are all **new files** that have never been added to or
 tracked by Git.
 
 Use `git status` anytime to view any untracked changes that have occurred, what
@@ -128,7 +128,7 @@ using the command `git add FileName.md`. Replace **FileName.md** with the name
 of your markdown file.
 
     # add a file, so that changes are tracked
-    $ git add ExampleBioFile.md
+    $ git add _posts/ExampleBioFile.md
 
     # check status again
     $ git status
@@ -178,11 +178,11 @@ covers the change.
 </div>
 
     # commit changes with message
-    $ git commit -m “new example file for demonstration”
+    $ git commit -m "new example file for demonstration"
 
     [master e3cd622] new example file for demonstration
-     1 file changed, 56 insertions(+), 4 deletions(-)
-     create mode 100644 _posts/ExampleFile.md
+     1 file changed, 56 insertions(+)
+     create mode 100644 _posts/ExampleBioFile.md
 
 
 **Understand the output:**
@@ -191,14 +191,14 @@ Each commit will look slightly different but the important parts include:
 *  `master xxxxxxx` this is the unique identifier for this set of changes or
 this commit. You will always be able to track this specific commit (this specific
  set of changes) using this identifier.
-* `_ file change, _ insertions(+), _ deletion (-)` this tells us how many files
-have changed and the number of type of changes made to the files including:
+* `_ file changed, _ insertions(+), _ deletions(-)` this tells us how many files
+have changed and the number and type of changes made to the files including:
 insertions, and deletions.
 
 <div id="ds-dataTip" markdown="1">
 <i class="fa fa-star"></i> **Data Tip:**
 It is a good idea to use `git status` frequently as you are working with Git
-in the shell. This allows you to keep track of change that you've made and what
+in the shell. This allows you to keep track of changes that you've made and what
  Git is actually tracking.
 </div>
 
@@ -237,7 +237,7 @@ To sync local changes with github.com, we can do the following:
 1. Check the status of our repo using `git status`. Are all of the changes added
 and committed to the repo?
 2. Use `git push origin master`. `origin` tells Git to push the files to the
-originating repo which in this case - is our fork on github.com which we originally
+originating repo, which in this case is our fork on github.com which we originally
 cloned to our local computer. `master` is the repo branch that you are
 currently working on.
 
@@ -259,7 +259,7 @@ fork, in our github.com account.
       (use "git push" to publish your local commits)
 
     # transfer committed changes to the forked repo
-    git push origin master
+    $ git push origin master
 
     Counting objects: 1, done.
     Delta compression using up to 4 threads.
@@ -270,8 +270,11 @@ fork, in our github.com account.
        5022aca..e3cd622  master -> master
 
 
-NOTE: You may be asked for your username and password! This is your github.com
-username and password.
+NOTE: You may be asked for your github.com username and password. GitHub no
+longer accepts your account password here. Instead, enter a
+<a href="https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens" target="_blank">personal access token</a>
+when prompted for a password, or sign in through the browser window that Git
+Credential Manager (included with Git for Windows) opens.
 
 **Understand the output:**
 
@@ -297,16 +300,16 @@ Let’s view our recent commit in our forked repo on GitHub.
 into bash on your computer?
 4. Next, click on the **<>CODE** link which is ABOVE the commits link in github.
 5. Is the Markdown file that you added and committed locally at the command
-line on your computer, there in the same directory (**participants/pre-institute2-git**) that you saved it on your
+line on your computer, there in the same directory (**participants/2018-RemoteSensing/pre-institute2-git**) that you saved it on your
 laptop?
 
  <figure>
 	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/Git-ForkScreenshot-file.png">
 	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/Git-ForkScreenshot-file.png"
-	alt="Screenshot of a forked NEON Data Instituterepository on github.com displaying an example .md file within the repository.">
+	alt="Screenshot of a forked NEON Data Institute repository on github.com displaying an example .md file within the repository.">
 	</a>
 	<figcaption>An example .md file located within the
-	<strong> participants/2017-RemoteSensing/pre-institute2-git </strong> of a Data Institute repo fork.
+	<strong>participants/2018-RemoteSensing/pre-institute2-git</strong> directory of a Data Institute repo fork.
 Source: National Ecological Observatory Network (NEON)
 	</figcaption>
 </figure>
@@ -324,7 +327,7 @@ Remember the structure of our workflow.
 
 We’ve added changes from our local
 repo on our computer and pushed them to our fork on github.com. But this fork
-is in our individual user account, not NEONS. This fork is
+is in our individual user account, not NEON's. This fork is
 **separate from** the central repo. Changes to a fork in our github.com account
  do not automatically transfer to the central repo. We need to sync them! We will
  learn how to sync these two
@@ -342,7 +345,7 @@ On your computer, in shell (at the command line):
 * `git status`
 * `git add FileName`
 * `git status` - make sure everything is added and ready for commit
-* `git commit -m “messageHere”
+* `git commit -m "messageHere"`
 * `git push origin master`
 
 On the github.com website:

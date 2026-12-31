@@ -1,7 +1,7 @@
 ---
 syncID: 01a3327fae774337ace59ced0f6fd86f
 title: "Git 07: Updating Your Repo by Setting Up a Remote"
-description: "This tutorial covers how to set up a repository to update your local repo with any any changes from the central repo."
+description: "This tutorial covers how to set up a repository to update your local repo with any changes from the central repo."
 dateCreated: 2017-06-20
 authors: Megan A. Jones
 contributors: Felipe Sanchez
@@ -18,7 +18,7 @@ urlTitle: git-setup-remote
 
 
 This tutorial covers how to set up a Central Repo as a remote to your local repo 
-in order to update your local fork with updates. You want to do this every time
+in order to update your local repo with any changes. You want to do this every time
 before starting new edits in your local repo.  
 
 <div id="ds-objectives" markdown="1">
@@ -48,12 +48,12 @@ our github.com account.
 5. We've completed a *Pull Request* to update the central repository with our 
 changes.  
 
-Once you're all setup to work on your project, you won't need to repeat the fork 
+Once you're all set up to work on your project, you won't need to repeat the fork 
 and clone steps. But you do want to update your local repository with any changes 
-other's may have added to the central repository. How do we do this? 
+others may have added to the central repository. How do we do this? 
 
 We will do this by directly pulling the updates from the central repo to our
-local repo by setting up the local repo as a "remote". A "remote" repo is any 
+local repo by setting up the central repo as a "remote". A "remote" repo is any 
 repo which is not the repo that you are currently working in. 
 
 <figure class="half">
@@ -122,15 +122,15 @@ up the central repository as an upstream remote for our repo.
 
 First, we need the URL of the central repository. Navigate to the central 
 repository in GitHub **NEONScience/DI-NEON-participants**. Select the
-green **Clone or Download** button (just like we did when we cloned the repo) to 
+green **Code** button (just like we did when we cloned the repo) to 
 copy the URL of the repo. 
 
 #### Step 2: Add the Remote
 
-Second, we need to connect the upstream remote -- the central repository to 
+Second, we need to connect the upstream remote (the central repository) to
 our local repo. 
 
-Make sure you are still in you local repository in bash
+Make sure you are still in your local repository in bash.
 
 First, navigate to the desired directory.
 
@@ -147,9 +147,7 @@ Here you are adding an upstream remote with the given URL.
 #### Step 3: Update Local Repo
 
 
-Use `git pull` to sync your local repo with the forked GitHub.com repo.
-
-Second, update local repo using `git pull` with the added directions of 
+Next, update your local repo from the central repo using `git pull` with the added directions of 
 `upstream` indicating the central repository and `master` specifying which 
 branch you are pulling down (remember, branches are a great tool to look into 
 once you're comfortable with Git and GitHub, but we aren't going to focus on 
@@ -162,7 +160,7 @@ them. Just use `master`).
     remote: Total 25 (delta 16), reused 19 (delta 10), pack-reused 0
     Unpacking objects: 100% (25/25), done.
     From https://github.com/NEONScience/DI-NEON-participants
-        74d9b7b..463e6f0  master   -> origin/master
+        74d9b7b..463e6f0  master   -> upstream/master
     Auto-merging _posts/institute-materials/example.md
 
 
@@ -182,9 +180,9 @@ Now that you've synced your local repo, let's check the status of the repo.
 
 #### Step 4: Complete the Cycle
 
-Now you are set up with the additions, you will need to add and commit those changes.
-Once you've done that, you can push the changes back up to your fork on
-github.com.
+Now your local repo is up to date with the central repo (`git pull` merges and
+commits the updates for you). Make your edits, `git add` and `git commit` them,
+and then push the changes back up to your fork on github.com.
 
     $ git push origin master
 

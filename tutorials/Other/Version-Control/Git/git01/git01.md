@@ -50,7 +50,7 @@ Deeper" by Jorge Cham <a href="http://www.phdcomics.com" target="_blank"> www.ph
 	</figcaption>
 </figure>
 
-## Types of Version control
+## Types of Version Control
 
 There are many forms of version control. Some not as good:
 
@@ -90,17 +90,17 @@ document to efficiently combine ideas and changes.
 **Thought Questions:** Think of a specific time when
 you weren’t using version control that it would have been useful.
 
-* Why would version control have been helpful to your project & work flow?  
+* Why would version control have been helpful to your project & workflow?  
 * What were the consequences of not having a version control system in place?
 </div>
 
-## How Version Control Systems Works
+## How Version Control Systems Work
 
 ### Simple Version Control Model
 
 A version control system keeps track of what has changed in one or more files
-over time. The way this tracking occurs, is slightly different between various
-version control tools including `git`, `mercurial` and `svn`. However the
+over time. The way this tracking occurs is slightly different between various
+version control tools including `git`, `mercurial` and `svn`. However, the
 principle is the same.
 
 Version control systems begin with a base version of a document. They then
@@ -137,14 +137,14 @@ alt="Graphic showing how different versions of the same document can be saved wi
 	</figcaption>
 </figure>
 
-If there aren’t conflicts between the users changes (a conflict is an area
+If there aren’t conflicts between the users' changes (a conflict is an area
 where both users modified the same part of the same document in different
 ways) you can review two sets of changes on the same base document.
 
  <figure>
 	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/SWC_Git_merge.svg">
 	<img src="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/SWC_Git_merge.svg"
-	alt="Graphic showing how two sets of changes to the same bsae document can be reviewed together within a version control system if there are no conflicts.">
+	alt="Graphic showing how two sets of changes to the same base document can be reviewed together within a version control system if there are no conflicts.">
 	</a>
 	<figcaption>Two sets of changes to the same base document can be reviewed
 	together, within a version control system <strong> if </strong> there are no conflicts (areas
@@ -186,7 +186,7 @@ copy of the repository at any time.
 <figure>
  <a href="http://betterexplained.com/wp-content/uploads/version_control/distributed/distributed_example.png">
  <img src="http://betterexplained.com/wp-content/uploads/version_control/distributed/distributed_example.png"
- alt="Graphic showing an example of the use of a distributed version control system. In this example, Joe, Sue, and Eve are all working together to update a central repository. Each user has their own copy of the repository, and can contribute to the central repository at a any time.">
+ alt="Graphic showing an example of the use of a distributed version control system. In this example, Joe, Sue, and Eve are all working together to update a central repository. Each user has their own copy of the repository, and can contribute to the central repository at any time.">
  </a>
  <figcaption>Distributed version control models allow many users to
 contribute to the same central document.
@@ -209,8 +209,8 @@ will do your work locally on your laptop.
 4. When you are ready to submit your changes to the NEON repository, you will:
    * Sync your local copy of the repository with NEON's central
 repository so you have the most up to date version, and then,
-   * Push the changes you made to your local copy (or fork) of the repository to
-NEON's main repository.
+   * Push the changes you made in your local copy to your fork on GitHub, and then
+submit a pull request to NEON's central repository.
 
 Each participant in the institute will be contributing to the NEON central
 repository using the same workflow! Pretty cool stuff.
@@ -225,7 +225,7 @@ repository using the same workflow! Pretty cool stuff.
 	into your github.com account. You can then copy or <code>clone</code> your
 	fork, to your local computer where you can make edits. When you are done
 	working, you can push or transfer those edits back to your local fork. When
-	you are read to update the NEON central repository, you submit a pull
+	you are ready to update the NEON central repository, you submit a pull
 	request. We will walk through the steps of this workflow over the
 	next few lessons.
 	Source: National Ecological Observatory Network (NEON)
@@ -237,7 +237,7 @@ Let's get some terms straight before we go any further.
 
 * **Central repository** - the central repository is what all participants will
 add to. It is the "final working version" of the project.
-* **Your forked repository** - is a "personal” working copy of the
+* **Your forked repository** - is a "personal" working copy of the
 central repository stored in your GitHub account. This is called a fork.
 When you are happy with your work, you update your repo from the central repo,
 then you can update your changes to the central NEON repository.
@@ -247,12 +247,12 @@ own computer. You will most often do all of your work locally on your computer.
 <div id="ds-dataTip" markdown="1">
 <i class="fa fa-star"></i> **Data Tip:** Other Workflows -- There are many other
 git workflows.
-<a href="https://ru.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow" target="_blank">Read more about other workflows</a>.
+<a href="https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow" target="_blank">Read more about other workflows</a>.
 This resource mentions Bitbucket, another web-based hosting service like GitHub.
 </div>
 
 ## Additional Resources:
-Further documentation for and how-to-use direction for Git, is provided by the
-<a href="https://git-scm.com/doc " target="_blank" >Git Pro version 2 book by Scott Chacon and Ben Straub </a>,
+Further documentation and how-to directions for Git are provided in the
+<a href="https://git-scm.com/doc" target="_blank">Pro Git book (2nd edition) by Scott Chacon and Ben Straub</a>,
 available in print or online. If you enjoy learning from videos, the site hosts
 several.

@@ -25,8 +25,8 @@ At the end of this activity, you will be able to:
 
 * Create a GitHub account.
 * Know how to navigate to and between GitHub repositories.
-* Create your own fork, or copy, a GitHub repository.
-* Explain the relationship between your forked repository and the master
+* Create your own fork, or copy, of a GitHub repository.
+* Explain the relationship between your forked repository and the central
 repository it was created from.
 
 ****
@@ -46,7 +46,7 @@ If you do not already have a GitHub account, go to <a href="http://github.com" t
 your free account. Pick a username that you like! This username is what your
 colleagues will see as you work with them in GitHub and Git.
 
-Take a minute to setup your account. If you want to make your account more
+Take a minute to set up your account. If you want to make your account more
 recognizable, be sure to add a profile picture to your account!
 
 If you already have a GitHub account, simply sign in.
@@ -54,16 +54,16 @@ If you already have a GitHub account, simply sign in.
 <div id="ds-dataTip" markdown="1">
 <i class="fa fa-star"></i> **Data Tip:** Are you a student? Sign up for the
 <a href="https://education.github.com/pack" target="_blank" >Student Developer Pack</a>
-and get the Git Personal account free (with unlimited private repos and other
-discounts/options; normally $7/month).
+and get GitHub Pro for free, along with other discounts and tools for
+students.
 </div>
 
 ## Navigate GitHub
 
 ### Repositories, AKA Repos
 
-Let's first discuss the repository or "repo". (The cool kids say repo, so we will
-jump on the git cool kid bandwagon) and use "repo" from here on in. According to
+Let's first discuss the repository or "repo". The cool kids say repo, so we will
+jump on the git cool kid bandwagon and use "repo" from here on in. According to
 <a href="https://help.github.com/articles/github-glossary/" target="_blank"> the GitHub glossary</a>:
 
 > A repository is the most basic element of GitHub. They're easiest to imagine
@@ -218,8 +218,8 @@ NEON central repo until you sync your fork with the NEON central repo.
 
 On the github.com website:
 
-* Navigate to desired repo that you want to fork.
-* Click Fork button.
+* Navigate to the repo that you want to fork.
+* Click the Fork button.
 
 ****
 

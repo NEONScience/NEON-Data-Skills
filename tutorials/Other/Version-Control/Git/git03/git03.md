@@ -1,5 +1,5 @@
 ---
-syncID: 79a2980fe531424fb457b9c3ca61db6c 
+syncID: 79a2980fe531424fb457b9c3ca61db6c
 title: "Git 03: Git Clone - Work Locally On Your Computer"
 description: "This tutorial teaches you how to clone or copy a
 GitHub repository to your local computer."
@@ -23,7 +23,7 @@ that you can work locally on files within the repo.
 ## Learning Objectives
 At the end of this activity, you will be able to:
 
-* Be able to use the `git clone` command to create a local version of a GitHub
+* Use the `git clone` command to create a local version of a GitHub
 repository on your computer.
 
 ## Additional Resources
@@ -76,7 +76,9 @@ Start from the github.com interface:
 
 1. Navigate to the repo that you want to clone (copy) to your computer --
 this should be `YOUR-USER-NAME/DI-NEON-participants`.  
-2. Click on the **Clone or Download** dropdown button and copy the URL of the repo.
+2. Click on the green **Code** dropdown button and copy the URL of the repo.
+(In older versions of GitHub, like the screenshot below, this button was
+labeled **Clone or Download**.)
 
  <figure>
 	<a href="https://raw.githubusercontent.com/NEONScience/NEON-Data-Skills/main/graphics/reproducible-science/Git-ForkScreenshot-clone.png">
@@ -93,7 +95,7 @@ this should be `YOUR-USER-NAME/DI-NEON-participants`.
 
 Then on your local computer:
 
-1. Your computer should already be setup with Git and a bash shell interface.
+1. Your computer should already be set up with Git and a bash shell interface.
 If not, please refer to the Institute setup materials before continuing.
 2. Open bash on your computer and navigate to the local GitHub directory that
 you created using the Set-up Materials.
@@ -102,8 +104,8 @@ To do this, at the command prompt, type:
 
     $ cd ~/Documents/GitHub
 
-Note: If you have stored your GitHub directory in a location that is different
-- i.e. it is not `/Documents/GitHub`, be sure to adjust the above code to
+Note: If you have stored your GitHub directory in a different location
+(i.e., it is not `~/Documents/GitHub`), be sure to adjust the above code to
 represent the actual path to the GitHub directory on your computer.
 
 Now use `git clone` to clone, or create a copy of, the entire repo in the
@@ -111,7 +113,7 @@ GitHub directory on your computer.
 
 
     # clone the forked repo to our computer
-    $ git clone https://github.com/neon/DI-NEON-participants.git
+    $ git clone https://github.com/YOUR-USER-NAME/DI-NEON-participants.git
 
 <div id="ds-dataTip" markdown="1">
 <i class="fa fa-star"></i> **Data Tip:**
@@ -126,7 +128,7 @@ able to copy and paste within the bash environment.
 The output shows you what is being cloned to your computer.
 
 
-    Cloning into 'DI-NEON-participants.git'...
+    Cloning into 'DI-NEON-participants'...
     remote: Counting objects: 3808, done.
     remote: Total 3808 (delta 0), reused 0 (delta 0), pack-reused 3808
     Receiving objects: 100% (3808/3808), 2.92 MiB | 2.17 MiB/s, done.
@@ -148,7 +150,7 @@ directory.
     # view directory contents
     $ ls
 
-Next, navigate to your copy of the  data institute repo using `cd` or change
+Next, navigate to your copy of the Data Institute repo using `cd` or change
 directory:
 
     # navigate to the NEON participants repository
@@ -163,7 +165,7 @@ directory:
     _config.yml		_site			institute-materials
     _data			assets			org
 
-Alternatively, we can view the local repo `DI-NEON-participants` in a finder (Mac)
+Alternatively, we can view the local repo `DI-NEON-participants` in a Finder (Mac)
 or Windows Explorer (Windows) window. Simply open your Documents in a window and
 navigate to the new local repo.
 
@@ -188,7 +190,7 @@ In shell:
 
 * `git clone URLhere`
 
-Note: that you can copy the URL of your repository directly from GitHub.
+Note that you can copy the URL of your repository directly from GitHub.
 
 ****
 

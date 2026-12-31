@@ -1,7 +1,7 @@
 ---
 syncID: c31429a97db04e868c75bb6866b2a039
 title: "Set up GitHub Working Directory - Quick Intro to Bash"
-description: "This page reviews how to check that github is installed on your computer. It also provides a quick overview of Bash shell. Finally, we will setup a working GitHub directory."
+description: "This page reviews how to check that Git is installed on your computer. It also provides a quick overview of Bash shell. Finally, we will setup a working GitHub directory."
 dateCreated: 2014-05-06
 authors: Materials adapted from Software Carpentry by NEON staff
 contributors:
@@ -37,7 +37,7 @@ fundamental to using a wide range of other powerful tools and computing
 resources (including “high-performance computing” supercomputers). 
 
 This section is an abbreviated form of 
-<a href="http://swcarpentry.github.io/shell-novice/" target="_blank">Software Carpentry’s The Unix Shell for Novice’s</a> 
+<a href="http://swcarpentry.github.io/shell-novice/" target="_blank">Software Carpentry’s The Unix Shell for Novices</a> 
 workshop lesson series. Content and wording (including all the above) is heavily
 copied and credit is due to those creators 
 (<a href="https://github.com/swcarpentry/shell-novice/blob/gh-pages/AUTHORS" target="_blank">full author list</a>).
@@ -71,7 +71,7 @@ type the prompt (`$`), only the commands that follow it.
 In these tutorials, subsequent lines that follow a prompt and do not start with 
 `$` are the output of the command. 
 
-### listing contents - ls
+### List contents -- ls
 Next, let's find out where we are by running a command called `pwd` -- print 
 working directory. At any moment, our **current working directory** is our 
 current default directory. I.e., the directory that the computer assumes we 
@@ -103,7 +103,7 @@ $ cd ~
 ```
 
 Now let's learn the command that will let us see the contents of our own 
-file system. We can see what's in our home directory by running `ls` --listing.
+file system. We can see what's in our home directory by running `ls` (list).
 
 ```bash
 $ ls
@@ -133,14 +133,14 @@ sub-directory in our current working directory or a file path if not.
 doesn't change the directory, it changes the shell's idea of what directory we 
 are in.
 
-To move to the Documents directory, we can use the following series of commands 
+To move to the Documents directory, we can use the following command
 to get there: 
 
 ```bash
 $ cd Documents
 ```
 
-These commands will move us from our home directory into our Documents 
+This command will move us from our home directory into our Documents 
 directory. `cd` doesn't print anything, but if we run `pwd` after it, we can 
 see that we are now in `/Users/neon/Documents`.
 
@@ -170,7 +170,7 @@ We can use the command `mkdir NAME`-- “make directory”
 ```bash
 $ mkdir GitHub
 ```
-There is not output. 
+There is no output. 
 
 Since `GitHub` is a relative path (i.e., doesn't have a leading slash), the 
 new directory is created in the current working directory:
@@ -184,7 +184,7 @@ data/  elements/  GitHub/  animals.txt  planets.txt  sunspot.txt
 <div id="ds-dataTip" markdown="1">
 <i class="fa fa-star"></i> **Data Tip:** This material is a much abbreviated form of the 
 <a href="http://swcarpentry.github.io/shell-novice/" target="_blank"> Software Carpentry Unix Shell for Novices</a>
-workhop. Want a better understanding of shell? Check out the full series!
+workshop. Want a better understanding of shell? Check out the full series!
 </div>
 
 ## Is Git Installed Correctly? 
@@ -225,7 +225,7 @@ started with Git:
 On a command line, Git commands are written as `git verb`, where `verb` is what
 we actually want to do. 
 
-Set up you own git with the following command, using your own information instead
+Set up your own Git with the following command, using your own information instead
 of NEON's. 
 
 ```bash
@@ -267,11 +267,11 @@ about version control and how Git & GitHub work.
 
 <div id="ds-dataTip" markdown="1">
 <i class="fa fa-star"></i> **Data Tip:** 
-<a href="https://desktop.github.com/" target="_blank"> GitDesktop </a>
+<a href="https://desktop.github.com/" target="_blank"> GitHub Desktop </a>
 is a GUI (one of many) for 
 using GitHub that is free and available for both Mac and Windows operating 
-systems. In NEON Data Skills workshops & Data Institutes will only teach how to 
-use Git through command line, and not support use of GitDesktop 
+systems. In NEON Data Skills workshops & Data Institutes we will only teach how to 
+use Git through command line, and not support use of GitHub Desktop 
 (or any other GUI), however, you are welcome to check it out and use it if you 
 would like to. 
 </div>

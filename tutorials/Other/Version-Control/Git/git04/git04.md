@@ -16,7 +16,7 @@ urlTitle: markdown-files
 ---
 
 
-This tutorial covers how create and format Markdown files.
+This tutorial covers how to create and format Markdown files.
 
 <div id="ds-objectives" markdown="1">
 
@@ -31,7 +31,7 @@ At the end of this activity, you will be able to:
 ## What is the .md Format?
 
 Markdown is a human readable syntax for formatting text documents. Markdown can
-be used to produce nicely formatted documents including pdfs, web pages and more. 
+be used to produce nicely formatted documents including PDFs, web pages and more. 
 In fact, this web page that you are reading right now is generated from a markdown document!
 
 In this tutorial, we will create a markdown file that documents both who you are
@@ -42,10 +42,10 @@ and also the project that you might want to work on at the NEON Data Institute.
 
 Markdown is simple plain text, that is styled using symbols, including:
 
-* ` #`: a header element
+* `#`: a header element
 * `**`: bold text
 * `*`: italic text
-* ` ` `: code blocks
+* `` ``` ``: code blocks
 
 Let's review some basic markdown syntax.
 
@@ -55,7 +55,7 @@ Plain text will appear as text in a Markdown document. You can format that
 text in different ways.
 
 For example, if we want to highlight a function or some code within a plain text
-paragraph, we can use one backtick on each side of the text ( ` ` ), like this:
+paragraph, we can use one backtick on each side of the text ( `` ` `` ), like this:
 `Here is some code`. This is the backtick, or grave; not an apostrophe (on most
 US keyboards it is on the same key as the tilde).  
 
@@ -63,20 +63,20 @@ To add emphasis to other text you can use **bold** or *italics*.
 
 Have a look at the markdown below:
 
-	  The use of the highlight ( `text` ) will be reserved for denoting code.
-    To add emphasis to other text use **bold** or *italics*.
+    The use of the highlight ( `text` ) will be reserved for denoting code when
+    used in text. To add emphasis to other text use **bold** or *italics*.
 
-Notice that this sentence uses a code highlight "``", bold and italics.
+Notice that this sentence uses a code highlight, bold and italics.
 As a rendered markdown chunk, it looks like this:
 
-The use of the highlight ( `text` ) will be reserve for denoting code when
+The use of the highlight ( `text` ) will be reserved for denoting code when
 used in text. To add emphasis to other text use **bold** or *italics*.
 
 ### Horizontal Lines (rules)
 
 Create a rule:
 
-	  ***
+    ***
 
 Below is the rule rendered:
 
@@ -86,7 +86,7 @@ Below is the rule rendered:
 
 You can create a heading using the pound (#) sign. For the headers to render 
 properly there must be a space between the # and the header text. 
-Heading one is 1 pound sign, heading two is 2 pound signs, etc as follows:
+Heading one is 1 pound sign, heading two is 2 pound signs, etc., as follows:
 
 ## Heading two
 	## Heading two
@@ -105,9 +105,9 @@ For a more thorough list of markdown syntax, please read this
 	
 <i class="fa fa-star"></i> **Data Tip:**
 There are many free Markdown editors out there! The
-<a href="http://Atom.io" target="_blank">atom.io</a>
-editor is a powerful text editor package by GitHub, that also has a Markdown
-renderer allowing you to see what your Markdown looks like as you are working.
+<a href="https://code.visualstudio.com/" target="_blank">Visual Studio Code</a>
+editor is a powerful, free text editor that also has a built-in Markdown
+preview, allowing you to see what your Markdown looks like as you are working.
 
 </div>
 
@@ -127,7 +127,7 @@ First, create a .md file using the text editor of your preference. Name the
 file with the naming convention:
  LastName-FirstName.md
 
- Save the file to the **participants/2017-RemoteSensing/pre-institute2-git** directory in your
+ Save the file to the **participants/2018-RemoteSensing/pre-institute2-git** directory in your
  local DI-NEON-participants repo (the copy on your computer).
 
 Add a brief bio using headers, bold and italic formatting as makes sense.
