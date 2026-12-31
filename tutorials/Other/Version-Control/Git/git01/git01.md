@@ -19,6 +19,7 @@ In this page, you will be introduced to the importance of version control in
 scientific workflows.  
 
 <div id="ds-objectives" markdown="1">
+
 ## Learning Objectives
 At the end of this activity, you will be able to:
 
@@ -65,8 +66,10 @@ Some better:
 
 
 <div id="ds-dataTip" markdown="1">
+
 **Thought Question:** Do you currently implement
 any form of version control in your work?
+
 </div>
 
 ## More Resources:
@@ -87,11 +90,13 @@ overwriting something important. It also allows two people working on the same
 document to efficiently combine ideas and changes.
 
 <div id="ds-dataTip" markdown="1">
+
 **Thought Questions:** Think of a specific time when
 you weren’t using version control that it would have been useful.
 
 * Why would version control have been helpful to your project & workflow?  
 * What were the consequences of not having a version control system in place?
+
 </div>
 
 ## How Version Control Systems Work
@@ -245,10 +250,12 @@ then you can update your changes to the central NEON repository.
 own computer. You will most often do all of your work locally on your computer.
 
 <div id="ds-dataTip" markdown="1">
+
 <i class="fa fa-star"></i> **Data Tip:** Other Workflows -- There are many other
 git workflows.
 <a href="https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow" target="_blank">Read more about other workflows</a>.
 This resource mentions Bitbucket, another web-based hosting service like GitHub.
+
 </div>
 
 ## Additional Resources:

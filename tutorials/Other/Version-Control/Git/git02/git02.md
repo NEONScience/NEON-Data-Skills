@@ -20,6 +20,7 @@ In this tutorial, we will fork, or create a copy in your github.com account,
 an existing GitHub repository. We will also explore the github.com interface.
 
 <div id="ds-objectives" markdown="1">
+
 ## Learning Objectives
 At the end of this activity, you will be able to:
 
@@ -52,10 +53,12 @@ recognizable, be sure to add a profile picture to your account!
 If you already have a GitHub account, simply sign in.
 
 <div id="ds-dataTip" markdown="1">
+
 <i class="fa fa-star"></i> **Data Tip:** Are you a student? Sign up for the
 <a href="https://education.github.com/pack" target="_blank" >Student Developer Pack</a>
 and get GitHub Pro for free, along with other discounts and tools for
 students.
+
 </div>
 
 ## Navigate GitHub
@@ -169,16 +172,20 @@ any time by clicking the fork button in the upper right hand corner on github.co
 
 
  <div id="ds-challenge" markdown="1">
+
 ## Activity: Fork the NEON Data Institute Participants Repo
 
 Create your own fork of the DI-NEON-participants now.
+
 </div>
 
 
 <div id="ds-dataTip" markdown="1">
+
 <i class="fa fa-star"></i> **Data Tip:** You can change the name of a forked
 repo and it will still be connected to the central repo from which it was forked.
 For now, leave it the same.
+
 </div>
 
 ## Check Out Your Data Institute Fork

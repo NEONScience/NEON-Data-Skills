@@ -20,6 +20,7 @@ This tutorial covers adding new edits or contents from your forked repo on githu
 to a central repo.
 
 <div id="ds-objectives" markdown="1">
+
 ## Learning Objectives
 At the end of this activity, you will be able to:
 
@@ -87,6 +88,7 @@ information from your forked repo to the central repo in GitHub is done using a
 
 
 <div id="ds-dataTip" markdown="1">
+
  <i class="fa fa-star"></i> **Data Tip:**
  A pull request to another repo is similar to a "push". However it allows
  for a few things:

@@ -19,6 +19,7 @@ urlTitle: github-git-add
 This tutorial reviews how to add and commit changes to a Git repo.
 
 <div id="ds-objectives" markdown="1">
+
 ## Learning Objectives
 At the end of this activity, you will be able to:
 
@@ -148,11 +149,13 @@ have been added to the Git tracking system but need to be **committed** as actua
 in the git repository history.
 
 <div id="ds-dataTip" markdown="1">
+
 <i class="fa fa-star"></i> **Data Tip:** If you want to delete a file from your
 repo, you can do so using `git rm file-name-here.fileExtension`. If you delete
 a file in the finder (Mac) or Windows Explorer, you will still have to use
 `git add` at the command line to tell git that a file has been removed from the
 repo, and to track that "change".
+
 </div>  
 
 ## Commit Changes - git commit
@@ -173,8 +176,10 @@ over time and when those changes occurred. Be sure that your message
 covers the change.
 
 <div id="ds-dataTip" markdown="1">
+
 <i class="fa fa-star"></i> 
 **Data Tip:** It is good practice to keep commit messages to fewer than 50 characters.
+
 </div>
 
     # commit changes with message
@@ -196,10 +201,12 @@ have changed and the number and type of changes made to the files including:
 insertions, and deletions.
 
 <div id="ds-dataTip" markdown="1">
+
 <i class="fa fa-star"></i> **Data Tip:**
 It is a good idea to use `git status` frequently as you are working with Git
 in the shell. This allows you to keep track of changes that you've made and what
  Git is actually tracking.
+
 </div>
 
 ## Why Add, then Commit?
@@ -242,10 +249,12 @@ cloned to our local computer. `master` is the repo branch that you are
 currently working on.
 
 <div id="ds-dataTip" markdown="1">
+
 <i class="fa fa-star"></i> **Data Tip:**
 Note about branches in Git: We won't cover branches in these tutorials, however,
 a Git repo can consist of many branches. You can think about a branch, like
 an additional copy of a repo where you can work on changes and updates. 
+
 </div>
 
 Let's push the changes that we made to the local version of our Git repo to our
@@ -285,9 +294,11 @@ in it instead of "mjones01".
 
 
 <div id="ds-dataTip" markdown="1">
+
 <i class="fa fa-star"></i> **Data Tip:** You can use Git and connect to GitHub
 directly in the RStudio interface. If interested, read
 <a href="http://www.r-bloggers.com/rstudio-and-github/" target="_blank">this R-bloggers How-To</a>.
+
 </div>
 
 ## View Commits in GitHub

@@ -85,6 +85,7 @@ $ pwd
 ```
 
 <div id="ds-dataTip" markdown="1">
+
 <i class="fa fa-star"></i> **Data Tip:** Home Directory Variation - The home 
 directory path will look different on different operating systems. On Linux it 
 may look like `/home/neon`, and on Windows it will be similar to
@@ -92,6 +93,7 @@ may look like `/home/neon`, and on Windows it will be similar to
 (It may look slightly different for different versions of Windows.) 
 In future examples, we've used Mac output as the default, Linux and Windows 
 output may differ slightly, but should be generally similar. 
+
 </div>
 
 If you are not, by default, in your home directory, you get there by typing: 
@@ -119,9 +121,11 @@ system and how you have customized your filesystem.)
 alphabetical order, arranged neatly into columns.
 
 <div id="ds-dataTip" markdown="1">
+
 <i class="fa fa-star"></i> **Data Tip:** What is a directory? That is a folder! Read the section on
 <a href="https://www.neonscience.org/set-working-directory-r" target="_blank"> Directory vs. Folder </a>
 if you find the wording confusing.
+
 </div> 
 
 ### Change directory -- cd
@@ -182,9 +186,11 @@ data/  elements/  GitHub/  animals.txt  planets.txt  sunspot.txt
 ```
 
 <div id="ds-dataTip" markdown="1">
+
 <i class="fa fa-star"></i> **Data Tip:** This material is a much abbreviated form of the 
 <a href="http://swcarpentry.github.io/shell-novice/" target="_blank"> Software Carpentry Unix Shell for Novices</a>
 workshop. Want a better understanding of shell? Check out the full series!
+
 </div>
 
 ## Is Git Installed Correctly? 
@@ -266,6 +272,7 @@ Now that Git is set up, you will be ready to start the Week 2 materials to learn
 about version control and how Git & GitHub work. 
 
 <div id="ds-dataTip" markdown="1">
+
 <i class="fa fa-star"></i> **Data Tip:** 
 <a href="https://desktop.github.com/" target="_blank"> GitHub Desktop </a>
 is a GUI (one of many) for 
@@ -274,4 +281,5 @@ systems. In NEON Data Skills workshops & Data Institutes we will only teach how 
 use Git through command line, and not support use of GitHub Desktop 
 (or any other GUI), however, you are welcome to check it out and use it if you 
 would like to. 
+
 </div>

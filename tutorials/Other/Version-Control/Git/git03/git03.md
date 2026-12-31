@@ -20,6 +20,7 @@ This tutorial covers how to `clone` a github.com repo to your computer so
 that you can work locally on files within the repo.
 
 <div id="ds-objectives" markdown="1">
+
 ## Learning Objectives
 At the end of this activity, you will be able to:
 
@@ -116,12 +117,14 @@ GitHub directory on your computer.
     $ git clone https://github.com/YOUR-USER-NAME/DI-NEON-participants.git
 
 <div id="ds-dataTip" markdown="1">
+
 <i class="fa fa-star"></i> **Data Tip:**
 Are you a Windows user and are having a hard time copying the URL into shell?
 You can copy and paste in the shell environment **after** you
 have the feature turned on. Right click on your bash shell window (at the top)
 and select "properties". Make sure "quick edit" is checked. You should now be
 able to copy and paste within the bash environment.
+
 </div>
 
 
@@ -173,10 +176,12 @@ Using either method, we can see that the file structure of our cloned repo
 exactly mirrors the file structure of our forked GitHub repo.
 
 <div id="ds-dataTip" markdown="1">
+
 **Thought Question:**
 Is the cloned version of this repo that you just created on your laptop, a
 direct copy of the NEON central repo -OR- of your forked version of the NEON
 central repo?
+
 </div>
 
 
